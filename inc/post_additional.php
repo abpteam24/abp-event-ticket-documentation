@@ -90,7 +90,7 @@ if (!defined('ABSPATH')) {
         Click <em>Add New Additional services</em> to add a row. Save the event to store the list.
     </p>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/36-event-editor-additional-services.png"><img class="abet_doc_screen_img" src="#" alt="Event editor additional services"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.7.2-admin-event-additional-configuration-custom.png"><img class="abet_doc_screen_img" src="#" alt="Event editor additional services"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Availability</strong>

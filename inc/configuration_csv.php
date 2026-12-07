@@ -15,7 +15,7 @@ if (!defined('ABSPATH')) {
         <li>Go to <em>Orders</em>, apply filters for the bookings you need, and choose the CSV export action.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/27-admin-global-order-lists-csv.png"><img class="abet_doc_screen_img" src="#" alt="Order lists CSV"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.7-admin-global-configuration-for-csv-file.png"><img class="abet_doc_screen_img" src="#" alt="Order lists CSV"></div>
 
     <div class="abet_doc_callout abet_doc_callout_warn">
         <strong>⚠️ Protect exported data</strong>

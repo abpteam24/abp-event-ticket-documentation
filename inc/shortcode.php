@@ -40,7 +40,7 @@ if (!defined('ABSPATH')) {
         <tbody>
             <tr>
                 <td><code>post_id</code></td>
-                <td>Display a specific event. When used, other filtering parameters are ignored. Example: <code>[abpet-booking post_id="123"]</code></td>
+                <td>Display a specific event only. When <code>post_id</code> is used, other filtering and listing options are ignored and only the registration section for that event is shown. Example: <code>[abpet-booking post_id="123"]</code></td>
                 <td>—</td>
             </tr>
             <tr>
@@ -111,21 +111,27 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/53-frontend-ticket-booking.png"><img class="abet_doc_screen_img" src="#" alt="Frontend ticket booking"></div>
-
     <h3>📄 Post List Shortcode</h3>
     <p class="abet_doc_section_intro">
         The <code>[abpet-post]</code> shortcode displays events without the booking/search interface. It accepts the
         same <code>post_id</code>, category, location, organizer, brand, speaker, filter, style, column, show, sort, and
-        pagination parameters as the booking shortcode. When <code>post_id</code> is set, the single event's details
-        template is rendered instead of a list.
+        pagination parameters as the booking shortcode. When <code>post_id</code> is set, only the registration section for that event is shown (other listing/filter options are ignored).
     </p>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/46-frontend-event-list.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list"></div>
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/49-frontend-event-list-cards.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list cards"></div>
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/50-frontend-event-list-prices.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list prices"></div>
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/51-frontend-event-details.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event details"></div>
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/52-frontend-event-details-highlights.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event details highlights"></div>
+    <p class="abet_doc_section_intro"><strong>Example (Grid layout):</strong> <code>[abpet-post style="grid"]</code> or <code>[abpet-booking style="grid"]</code> — shows events in a grid.</p>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>9.0-frontend-event-list-shortcode-grid-view.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list (grid)"></div>
+
+    <p class="abet_doc_section_intro"><strong>Example (Masonry layout):</strong> <code>[abpet-post style="missionary"]</code> or <code>[abpet-booking style="missionary"]</code> — shows events in a masonry layout.</p>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>9.2-frontend-event-list-shortcode-massonry-view.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list (masonry)"></div>
+
+    <p class="abet_doc_section_intro"><strong>Example (List layout):</strong> <code>[abpet-post style="list"]</code> or <code>[abpet-booking style="list"]</code> — shows events in a list view.</p>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>9.1-frontend-event-list-shortcode-list-view.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list (list)"></div>
+
+    <p class="abet_doc_section_intro"><strong>Example (Single event by <code>post_id</code>):</strong> <code>[abpet-post post_id="123"]</code> or <code>[abpet-booking post_id="123"]</code> — shows only that event’s registration/details view (other filters/list options are ignored).</p>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>10.1-frontend-event-details-page-default-template-witn-ticket-type.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event details (default template)"></div>
+
+    <p class="abet_doc_section_intro"><strong>Another single-event style example:</strong> same as above with a different event details template/style (modern) — output depends on your event/template settings.</p>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>10.2-frontend-event-details-page-modern-template-witn-ticket-type.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event details (modern template)"></div>
 
     <h3>🖼️ Gallery Shortcode</h3>
     <p class="abet_doc_section_intro">

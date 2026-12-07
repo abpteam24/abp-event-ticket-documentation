@@ -49,7 +49,7 @@ if (!defined('ABSPATH')) {
         <li>Use the delete icon to remove a ticket type.</li>
         <li>Click <em>Save Ticket Types</em> to store the list.</li>
     </ul>
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/4-admin-ticket-types.png"><img class="abet_doc_screen_img" src="#" alt="Ticket types"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>4.0-admin-global-reuseable-ticket-type-and-seatplan-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Ticket types / seat plan global"></div>
 
     <h3>🧱 Decor items</h3>
     <p class="abet_doc_section_intro">
@@ -98,7 +98,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/5-admin-seat-plan-settings.png"><img class="abet_doc_screen_img" src="#" alt="Seat plan list"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>4.1-admin-global-reuseable-seatplan-design.png"><img class="abet_doc_screen_img" src="#" alt="Seat plan design"></div>
 
     <h3>🛠️ Building a seat plan</h3>
     <ol class="abet_doc_steps">
@@ -124,7 +124,7 @@ if (!defined('ABSPATH')) {
         <li><strong>Clear Layout</strong> — empty the canvas and start again.</li>
     </ul>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/6-admin-seat-plan-designer.png"><img class="abet_doc_screen_img" src="#" alt="Seat plan designer"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>4.2-admin-global-reuseable-seatplan-view-mode.png"><img class="abet_doc_screen_img" src="#" alt="Seat plan view mode"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Seat plan vs event</strong>

@@ -51,7 +51,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/40-event-editor-timeline.png"><img class="abet_doc_screen_img" src="#" alt="Event editor timeline"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.7.0-admin-event-timeline-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Event editor timeline"></div>
 
     <div class="abet_doc_callout abet_doc_callout_tip">
         <strong>💡 Tip</strong>

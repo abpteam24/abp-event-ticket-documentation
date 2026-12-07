@@ -49,7 +49,7 @@ if (!defined('ABSPATH')) {
         <li><strong>Sort or remove rows</strong> - Drag rows to reorder, use the trash button to delete, and save the event to store the list.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/42-event-editor-faqs.png"><img class="abet_doc_screen_img" src="#" alt="Event editor FAQs"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.12.2-admin-event-faq-configuration-custom-faq.png"><img class="abet_doc_screen_img" src="#" alt="Event editor FAQs"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>📌 Both fields are required</strong>

@@ -43,7 +43,7 @@ if (!defined('ABSPATH')) {
             shown when the <em>Min &amp; Max qty</em> feature is enabled.</li>
     </ul>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/32-event-editor-ticket-and-price.png"><img class="abet_doc_screen_img" src="#" alt="Event editor ticket and price"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.2.2-admin-event-ticket-configuration-with-single-ticket-type.png"><img class="abet_doc_screen_img" src="#" alt="Event editor ticket and price"></div>
 
     <h3>🎟️ Ticket Configuration (general admission)</h3>
     <p class="abet_doc_section_intro">
@@ -96,7 +96,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/33-event-editor-multiple-ticket-types.png"><img class="abet_doc_screen_img" src="#" alt="Event editor multiple ticket types"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.2.3-admin-event-ticket-configuration-with-multi-ticket-type.png"><img class="abet_doc_screen_img" src="#" alt="Event editor multiple ticket types"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ How stock is calculated</strong>

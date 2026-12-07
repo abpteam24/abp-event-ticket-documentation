@@ -35,7 +35,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/18-admin-global-brands.png"><img class="abet_doc_screen_img" src="#" alt="Global brands"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.12-admin-global-reuseable-brand-list.png"><img class="abet_doc_screen_img" src="#" alt="Global brands"></div>
 
     <h3>🛠️ Managing brands</h3>
     <ul>
@@ -45,7 +45,7 @@ if (!defined('ABSPATH')) {
         <li>Brands can be dragged to change their order in the list.</li>
     </ul>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/19-admin-add-brand.png"><img class="abet_doc_screen_img" src="#" alt="Add brand"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.12-admin-add-brand-form-on-popup.png"><img class="abet_doc_screen_img" src="#" alt="Add brand"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ No logo field</strong>

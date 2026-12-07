@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
         <li>At checkout, customers can choose to pay in full or pay the partial amount if the event's settings allow it.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/45-event-editor-partial-payment.png"><img class="abet_doc_screen_img" src="#" alt="Event editor partial payment"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.10.1-admin-event-partial-payment-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Event editor partial payment"></div>
 
     <p>The order records the deposit and balance. Customers can review the amount due and pay it from WooCommerce <em>My Account</em>. Administrators can also record a balance payment from the order tools.</p>
     <div class="abet_doc_callout abet_doc_callout_warn">

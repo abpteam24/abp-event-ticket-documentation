@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
         and <em>Trash</em>, each with a count. The table shows the event image, title, ticket type and quantity, the
         event's own booking shortcode, and the action buttons. Long lists are split into pages.
     </p>
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/2-admin-events-list.png"><img class="abet_doc_screen_img" src="#" alt="Events list"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.0-admin-event-list-with-filter-and-pagination.png"><img class="abet_doc_screen_img" src="#" alt="Events list"></div>
 
     <h3>⚡ Available actions</h3>
     <table>

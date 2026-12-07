@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
         <li>Save the configuration and test a booking PDF.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/25-admin-global-pdf-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Ticket PDF configuration"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.5-admin-global-pdf-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Ticket PDF configuration"></div>
 
     <p>PDF download actions appear with eligible bookings when the required PDF tools are available. The PRO plugin also supports PDF attachments on booking emails when that option is enabled.</p>
 </div>

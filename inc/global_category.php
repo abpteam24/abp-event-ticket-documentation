@@ -47,7 +47,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/14-admin-global-categories.png"><img class="abet_doc_screen_img" src="#" alt="Global categories"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.10-admin-event-type-list-with-details.png"><img class="abet_doc_screen_img" src="#" alt="Global categories"></div>
 
     <h3>➕ Adding or editing a category</h3>
     <ol class="abet_doc_steps">
@@ -58,7 +58,7 @@ if (!defined('ABSPATH')) {
         <li><strong>Save</strong> - The category is stored and can be assigned to events.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/15-admin-add-category.png"><img class="abet_doc_screen_img" src="#" alt="Add category"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.10-admin-add-event-type-form-on-popup.png"><img class="abet_doc_screen_img" src="#" alt="Add category/form popup example"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>📌 Deleting a category</strong>

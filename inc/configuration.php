@@ -84,7 +84,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/7-admin-global-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Global configuration"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.0-admin-global-event-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Global configuration"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Conditional sections</strong>

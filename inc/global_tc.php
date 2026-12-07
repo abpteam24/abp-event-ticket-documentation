@@ -25,7 +25,7 @@ if (!defined('ABSPATH')) {
             <em>Import Global Term &amp; Conditions</em> to copy and edit it.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/24-admin-global-terms-conditions.png"><img class="abet_doc_screen_img" src="#" alt="Global terms and conditions"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.14-admin-global-reuseable-tern-and-condition-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Global terms and conditions"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Availability</strong>

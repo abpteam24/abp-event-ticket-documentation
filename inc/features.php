@@ -72,7 +72,7 @@ if (!defined('ABSPATH')) {
         <li>Shortcode-based embedding — the plugin's post type uses the classic editor, not Gutenberg.</li>
     </ul>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/47-frontend-event-list-features.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list features"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>9.0-frontend-event-list-shortcode-grid-view.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list (grid with features)"></div>
 
     <h3>👑 PRO Add-on</h3>
     <ul>

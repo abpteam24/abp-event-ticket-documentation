@@ -64,7 +64,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/8-admin-feature-on-off.png"><img class="abet_doc_screen_img" src="#" alt="Feature ON/OFF"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.1-admin-global-feature-on-off-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Feature ON/OFF"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Attendee Form</strong>

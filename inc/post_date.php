@@ -37,7 +37,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/34-event-editor-dates.png"><img class="abet_doc_screen_img" src="#" alt="Event editor dates"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.5.2-admin-event-date-configuration-specific.png"><img class="abet_doc_screen_img" src="#" alt="Event editor dates"></div>
 
     <h3>🔁 Periodic date settings</h3>
     <table>
@@ -65,7 +65,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/35-event-editor-periodic-dates.png"><img class="abet_doc_screen_img" src="#" alt="Event editor periodic dates"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.5.1-admin-event-date-configuration-recurring.png"><img class="abet_doc_screen_img" src="#" alt="Event editor periodic dates"></div>
 
     <h3>🚫 Special On/Off Dates</h3>
     <p class="abet_doc_section_intro">

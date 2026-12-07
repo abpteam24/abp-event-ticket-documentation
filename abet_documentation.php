@@ -30,6 +30,9 @@ if (!defined('ABET_DOC_URL')) {
 if (!defined('ABET_DOC_INC')) {
     define('ABET_DOC_INC', ABET_DOC_DIR . '/inc');
 }
+if (!defined('ABPET_IMG_DIR')) {
+    define('ABPET_IMG_DIR',  'https://abp-team.com/wp-content/uploads/abpet/');
+}
 
 if (!class_exists('ABET_Documentation')) {
     class ABET_Documentation {
@@ -157,6 +160,7 @@ if (!class_exists('ABET_Documentation')) {
                     ),
                 ),
                 $this->tab('abet_shortcode', __('Shortcodes', 'abet_documentation'), 'fas fa-code', 'shortcode.php', 'shortcode abpet-booking abpet-post abpet-gallery parameters'),
+                $this->tab('abet_my_booking', __('My Event Bookings', 'abet_documentation'), 'fas fa-calendar-check', 'my_event_bookings.php', 'my account bookings order history pdf download partial pay due cancel request customer'),
                 $this->tab('abet_template', __('Templating', 'abet_documentation'), 'fas fa-puzzle-piece', 'templating.php', 'template override theme'),
                 $this->tab('abet_translate', __('Translation', 'abet_documentation'), 'fas fa-language', 'translate.php', 'translation loco translate language'),
             );

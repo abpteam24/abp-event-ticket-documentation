@@ -59,7 +59,7 @@ if (!defined('ABSPATH')) {
         <em>Import Global Attendee Form</em> button on their own <em>Attendee Form</em> tab.
     </p>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/11-admin-global-attendee-form.png"><img class="abet_doc_screen_img" src="#" alt="Global attendee form"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.4-admin-global-reuseable-passenger-form-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Global attendee form"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Import, not inherit</strong>

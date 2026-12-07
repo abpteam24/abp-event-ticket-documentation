@@ -35,7 +35,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/16-admin-global-organizers.png"><img class="abet_doc_screen_img" src="#" alt="Global organizers"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.11-admin-global-reuseable-organizer-list.png"><img class="abet_doc_screen_img" src="#" alt="Global organizers"></div>
 
     <h3>🛠️ Managing organizers</h3>
     <ul>
@@ -45,7 +45,7 @@ if (!defined('ABSPATH')) {
         <li>Organizers can be dragged to change their order in the list.</li>
     </ul>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/17-admin-add-organizer.png"><img class="abet_doc_screen_img" src="#" alt="Add organizer"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.11-admin-add-organizer-form-on-popup.png"><img class="abet_doc_screen_img" src="#" alt="Add organizer"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Availability</strong>

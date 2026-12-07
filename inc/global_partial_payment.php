@@ -15,7 +15,7 @@ if (!defined('ABSPATH')) {
         <li>For each event that should accept deposits, edit the event and enable partial payment on its <em>Partial Payment</em> tab.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/30-admin-global-partial-payment.png"><img class="abet_doc_screen_img" src="#" alt="Global partial payment"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.20-admin-global-reuseable-partial-payment-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Global partial payment"></div>
 
     <p>The global value provides the default payment rule; event-level settings control whether a specific event offers partial payment and can specify its own value. The customer's unpaid balance is shown in their WooCommerce account and the booking/order details.</p>
 </div>

@@ -41,7 +41,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/9-admin-global-dates.png"><img class="abet_doc_screen_img" src="#" alt="Global dates"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.2-admin-global-date-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Global dates"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ One save for all events</strong>

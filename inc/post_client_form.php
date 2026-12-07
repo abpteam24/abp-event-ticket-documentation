@@ -88,7 +88,7 @@ if (!defined('ABSPATH')) {
         Use <em>Add New Form Item</em> to add a field. Save the event to store the form.
     </p>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/37-event-editor-attendee-form.png"><img class="abet_doc_screen_img" src="#" alt="Event editor attendee form"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.8.1-admin-event-attendee-form-configuration-custom-attendee-forms-with-single-form.png.png"><img class="abet_doc_screen_img" src="#" alt="Event editor attendee form"></div>
 
     <div class="abet_doc_callout abet_doc_callout_tip">
         <strong>💡 Reuse global fields</strong>

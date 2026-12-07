@@ -76,7 +76,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/3-admin-orders-list.png"><img class="abet_doc_screen_img" src="#" alt="Orders list"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>3.0-admin-order-list-with-filter-and-pagination.png"><img class="abet_doc_screen_img" src="#" alt="Orders list"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Automatic inventory</strong>

@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
         <li>Save or update the event. Repeat for other events as needed.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/44-event-editor-discount.png"><img class="abet_doc_screen_img" src="#" alt="Event editor discount"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.9-admin-event-discount-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Event editor discount"></div>
 
     <p>Global rules are configured separately under <em>Global Configuration → Global Discount</em>. Event-specific rules are stored with that event and do not require enabling the global-discount switches.</p>
 </div>

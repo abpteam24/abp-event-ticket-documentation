@@ -30,7 +30,7 @@ if (!defined('ABSPATH')) {
         <li><strong>Save FAQs Configuration</strong> - The library is stored and can now be reused by any event.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/23-admin-global-faqs.png"><img class="abet_doc_screen_img" src="#" alt="Global FAQs"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.15-admin-global-reuseable-faq-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Global FAQs"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>📌 Both fields are required</strong>

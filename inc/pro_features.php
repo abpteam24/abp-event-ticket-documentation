@@ -150,7 +150,7 @@ if (!defined('ABSPATH')) {
         <li>Install and activate ABP PDF Tools to enable PDF generation.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/48-frontend-event-list-pro-features.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list PRO features"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>8.0-frontend-booking-list-shortcode-grid-view.png"><img class="abet_doc_screen_img" src="#" alt="Frontend booking list (grid)"></div>
 
     <div class="abet_doc_callout abet_doc_callout_warn">
         <strong>⚠️ Keep the free plugin active</strong>

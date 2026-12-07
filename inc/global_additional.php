@@ -63,7 +63,7 @@ if (!defined('ABSPATH')) {
         <em>Import Additional Service</em> button on every event.
     </p>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/10-admin-global-additional-services.png"><img class="abet_doc_screen_img" src="#" alt="Global additional services"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.3-admin-global-reuseable-additional-service-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Global additional services"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Availability</strong>

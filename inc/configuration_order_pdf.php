@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
         <li>Save the settings. Open Orders, apply the desired filters, and use the PDF export action to create the attendee list for that result set.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/26-admin-global-order-lists-pdf.png"><img class="abet_doc_screen_img" src="#" alt="Order lists PDF"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.6-admin-global-order-list-pdf-view-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Order lists PDF"></div>
 
     <p>Review the selected columns before sharing or printing a list because it may contain customer personal or billing information.</p>
 </div>

@@ -39,7 +39,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/21-admin-global-features.png"><img class="abet_doc_screen_img" src="#" alt="Global features"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.13-admin-global-reuseable-feature-list.png"><img class="abet_doc_screen_img" src="#" alt="Global features"></div>
 
     <h3>💾 Saving the library</h3>
     <p class="abet_doc_section_intro">
@@ -47,7 +47,7 @@ if (!defined('ABSPATH')) {
         features become available when assigning features to an event.
     </p>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/20-admin-add-feature.png"><img class="abet_doc_screen_img" src="#" alt="Add feature"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.13-admin-add-feature-form-on-popup.png"><img class="abet_doc_screen_img" src="#" alt="Add feature"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Availability</strong>

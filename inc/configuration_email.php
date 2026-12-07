@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) {
         <li>Save, then test with a booking in one of the selected order statuses.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/28-admin-global-email.png"><img class="abet_doc_screen_img" src="#" alt="Booking email settings"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.8-admin-global-email-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Booking email settings"></div>
 
     <h3>Available content placeholders</h3>
     <p>Insert these placeholders in the email body; the plugin replaces them with booking data:</p>

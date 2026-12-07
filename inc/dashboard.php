@@ -87,7 +87,7 @@ if (!defined('ABSPATH')) {
         <em>Trash</em>.
     </p>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/1-admin-dashboard.png"><img class="abet_doc_screen_img" src="#" alt="Admin dashboard"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>1.0-admin-dashboard.png"><img class="abet_doc_screen_img" src="#" alt="Admin dashboard"></div>
 
     <div class="abet_doc_callout abet_doc_callout_tip">
         <strong>💡 Tip</strong>

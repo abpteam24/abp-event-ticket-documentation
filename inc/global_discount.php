@@ -15,7 +15,7 @@ if (!defined('ABSPATH')) {
         <li>Turn on the desired discount, add date ranges and percentages, and save the configuration.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/29-admin-global-discount.png"><img class="abet_doc_screen_img" src="#" alt="Global discount"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.19-admin-global-discount-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Global discount"></div>
 
     <p>Configure each discount type separately. To use different rules for one event, configure its <em>Discount</em> tab instead. Review the event's scheduled dates and sale settings so customers see the intended price for each booking period.</p>
 </div>

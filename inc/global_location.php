@@ -49,7 +49,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/12-admin-global-locations.png"><img class="abet_doc_screen_img" src="#" alt="Global locations"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.9-admin-reuseable-stops-or-location-list.png"><img class="abet_doc_screen_img" src="#" alt="Global locations"></div>
 
     <h3>➕ Adding or editing a location</h3>
     <ol class="abet_doc_steps">
@@ -61,7 +61,7 @@ if (!defined('ABSPATH')) {
         <li><strong>Click Save Location</strong> - The button reads <em>Update Location</em> when editing an existing entry.</li>
     </ol>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/13-admin-add-location.png"><img class="abet_doc_screen_img" src="#" alt="Add location"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.9-admin-add-location-form-on-popup.png"><img class="abet_doc_screen_img" src="#" alt="Add location"></div>
 
     <h3>🗺️ Google Location Map</h3>
     <p class="abet_doc_section_intro">

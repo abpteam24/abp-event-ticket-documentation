@@ -43,7 +43,7 @@ if (!defined('ABSPATH')) {
         (that is, when <em>Use Global Term &amp; Conditions?</em> is off). Save the event to store the content.
     </p>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/43-event-editor-terms-conditions.png"><img class="abet_doc_screen_img" src="#" alt="Event editor terms and conditions"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.11.2-admin-event-term-and-condition-configuration-custom-term-and-condition.png"><img class="abet_doc_screen_img" src="#" alt="Event editor terms and conditions"></div>
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Display only</strong>

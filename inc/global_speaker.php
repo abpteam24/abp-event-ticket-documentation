@@ -47,7 +47,7 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/22-admin-global-speakers.png"><img class="abet_doc_screen_img" src="#" alt="Global speakers"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>7.21-admin-global-reuseable-speaker-list.png"><img class="abet_doc_screen_img" src="#" alt="Global speakers"></div>
 
     <h3>➕ Adding a speaker</h3>
     <ol class="abet_doc_steps">

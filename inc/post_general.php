@@ -90,20 +90,20 @@ if (!defined('ABSPATH')) {
         </tbody>
     </table>
 
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/31-event-editor-general.png"><img class="abet_doc_screen_img" src="#" alt="Event editor general"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.1-admin-event-general-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Event editor general"></div>
 
     <h3>🔗 Related events</h3>
     <p class="abet_doc_section_intro">
         Use <em>Related Event</em> to promote other events on the details page. Select one or more published events to
         show as related items.
     </p>
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/39-event-editor-related-events.png"><img class="abet_doc_screen_img" src="#" alt="Event editor related events"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.13-admin-event-related-item-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Event editor related events"></div>
 
     <h3>✨ Event features</h3>
     <p class="abet_doc_section_intro">
         Assign highlights from the Features library (or create new ones) so they appear on the event details page.
     </p>
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/41-event-editor-features.png"><img class="abet_doc_screen_img" src="#" alt="Event editor features"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.14-admin-event-feature-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Event editor features"></div>
 
     <h3>🎤 Speaker profiles</h3>
     <p class="abet_doc_section_intro">
@@ -111,7 +111,7 @@ if (!defined('ABSPATH')) {
         stores a name, photo, designation, company, bio, website and social links, and appears on the event details
         page while <em>Active Speaker?</em> is on.
     </p>
-    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABET_DOC_URL . '/') ?>image/38-event-editor-speakers.png"><img class="abet_doc_screen_img" src="#" alt="Event editor speakers"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.7.0-admin-event-speker-configuration.png"><img class="abet_doc_screen_img" src="#" alt="Event editor speakers"></div>
 
     <div class="abet_doc_callout abet_doc_callout_tip">
         <strong>💡 Tip</strong>
