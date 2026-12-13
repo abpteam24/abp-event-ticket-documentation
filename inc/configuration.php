@@ -68,7 +68,7 @@ if (!defined('ABSPATH')) {
                 <td>Company name, address, phone and email.</td>
             </tr>
             <tr>
-                <td><strong>CSS Property</strong></td>
+                <td><strong>Typography</strong> (CSS Property)</td>
                 <td>Theme colours, border radius, font sizes and button/section colours.</td>
             </tr>
             <tr>
@@ -88,20 +88,22 @@ if (!defined('ABSPATH')) {
 
     <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Conditional sections</strong>
-        Additional services, Attendee Form, Location, Category, Organizer, Brand, Feature, Speaker, FAQ and
-        Term &amp; Conditions only appear when their matching toggle is switched on under <em>Feature ON/OFF</em>.
-        The PRO sections (PDF, Order Lists PDF, Order Lists CSV, E-Mail, Partial Payment and Global Discount) appear
-        only while ABP Event Ticket PRO is active.
+        Additional services, Attendee Form, Category, Organizer, Brand, Feature, Speaker, FAQ and Term &amp; Conditions
+        only appear when their matching toggle is switched on under <em>Feature ON/OFF</em>. The <em>Location</em> tab
+        is always present; its toggle only controls the location field and the Google map on events. The PRO sections
+        (PDF, Order Lists PDF, Order Lists CSV, E-Mail, Partial Payment and Global Discount) appear only while
+        ABP Event Ticket PRO is active.
     </div>
 
     <h3>💾 Saving</h3>
     <p class="abet_doc_section_intro">
-        Each section has its own save button labelled <em>Save {section name} Configuration</em> - for example
-        <em>Save Events Configuration</em>, <em>Save Feature ON/OFF Configuration</em>, <em>Save Slider
-        Configuration</em>, <em>Save Contact Information Configuration</em> and <em>Save CSS Property
-        Configuration</em>. The Dates tab uses <em>Save Global Date Configuration</em>, while the reusable libraries
-        (Location, Category, Organizer, Brand, Feature, Speaker, FAQ, Term &amp; Conditions) save through Add New,
-        Edit, and Save Global buttons or the library's own AJAX save. Changes apply immediately.
+        Each section has its own save button, labelled <em>Save {tab name} Global Configuration</em> - for example
+        <em>Save Events Global Configuration</em>, <em>Save Feature ON/OFF Global Configuration</em>, <em>Save Slider
+        Global Configuration</em>, <em>Save Contact Information Global Configuration</em> and <em>Save Typography
+        Global Configuration</em>. The Dates tab uses <em>Save Global Date Configuration</em>, while the reusable
+        libraries (Additional services, Attendee Form, FAQ, Term &amp; Conditions) use their own labels such as
+        <em>Save Global Attendee Form Configuration</em>. Location, Category, Organizer, Brand, Feature and Speaker
+        save through Add New, Edit, and Save Global buttons or the library's own AJAX save. Changes apply immediately.
     </p>
 
     <div class="abet_doc_callout abet_doc_callout_note">

@@ -156,7 +156,7 @@ if (!class_exists('ABET_Documentation')) {
                         $this->tab('abet_global_tc', __('Terms & Conditions', 'abet_documentation'), '🤝', 'global_tc.php', 'terms conditions policy'),
                         $this->tab('abet_slider', __('Slider', 'abet_documentation'), 'fas fa-photo-video', 'configuration_slider.php', 'slider gallery'),
                         $this->tab('abet_contact', __('Contact Information', 'abet_documentation'), 'fas fa-id-card-alt', 'configuration_contact.php', 'contact company address phone email'),
-                        $this->tab('abet_css_value', __('CSS Property', 'abet_documentation'), 'fas fa-drafting-compass', 'configuration_css.php', 'css color font size'),
+                        $this->tab('abet_css_value', __('Typography', 'abet_documentation'), 'fas fa-drafting-compass', 'configuration_css.php', 'typography css color font size'),
                     ),
                 ),
                 $this->tab('abet_shortcode', __('Shortcodes', 'abet_documentation'), 'fas fa-code', 'shortcode.php', 'shortcode abpet-booking abpet-post abpet-gallery parameters'),

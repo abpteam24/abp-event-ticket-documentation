@@ -25,9 +25,10 @@ if (!defined('ABSPATH')) {
 
     <h3>🎟️ Booking Shortcode</h3>
     <p class="abet_doc_section_intro">
-        The <code>[abpet-booking]</code> shortcode displays the booking interface. Use it to create a dedicated booking
-        page where customers can browse available events and complete a purchase. Show all events, or filter by a
-        specific event, category, location, organizer, brand, or speaker.
+        The <code>[abpet-booking]</code> shortcode displays the booking interface. Without <code>post_id</code> it shows
+        the booking search form, the taxonomy filter bar and the event cards, so customers can browse and book from one
+        page. With <code>post_id</code> it renders only the booking card for that one event, which makes it safe to place
+        on any page, post or page-builder layout that already has its own hero and content.
     </p>
     <table>
         <thead>
@@ -40,7 +41,7 @@ if (!defined('ABSPATH')) {
         <tbody>
             <tr>
                 <td><code>post_id</code></td>
-                <td>Display a specific event only. When <code>post_id</code> is used, other filtering and listing options are ignored and only the registration section for that event is shown. Example: <code>[abpet-booking post_id="123"]</code></td>
+                <td>Render only the booking card for one event: event title, date and time selector, ticket types or seat plan, attendee form, price total and add-to-cart. The hero, description, FAQ, terms and related events are not printed. Other listing attributes are ignored. Example: <code>[abpet-booking post_id="123"]</code></td>
                 <td>—</td>
             </tr>
             <tr>
@@ -70,7 +71,7 @@ if (!defined('ABSPATH')) {
             </tr>
             <tr>
                 <td><code>filter</code></td>
-                <td>Choose which taxonomy dropdowns the event list filter bar shows. Use <code>all</code> (default), <code>none</code> to hide the bar, a list such as <code>category,location</code>, or an exclusion list such as <code>-speaker</code>. Example: <code>[abpet-post filter="category,brand"]</code>. A taxonomy switched OFF in Event Ticket → Configuration → Feature ON/OFF never appears.</td>
+                <td>Choose which taxonomy dropdowns the event list filter bar shows. Use <code>all</code> (default), <code>none</code> to hide the bar, a list such as <code>category,location</code>, or an exclusion list such as <code>-speaker</code>. Example: <code>[abpet-post filter="category,brand"]</code>. A taxonomy switched OFF in Global Configuration → Feature ON/OFF never appears.</td>
                 <td>all</td>
             </tr>
             <tr>
@@ -85,12 +86,12 @@ if (!defined('ABSPATH')) {
             </tr>
             <tr>
                 <td><code>show</code></td>
-                <td>Number of events to display (0–100).</td>
+                <td>Number of events to display (0–100). With <code>0</code> the list shows three items per column, so the default three-column grid shows nine events.</td>
                 <td>0</td>
             </tr>
             <tr>
                 <td><code>sort</code></td>
-                <td>Sort direction. Options: <code>ASC</code>, <code>DESC</code>.</td>
+                <td>Event date sort direction: <code>ASC</code> for oldest first, <code>DESC</code> for newest first.</td>
                 <td>ASC</td>
             </tr>
             <tr>
@@ -103,34 +104,53 @@ if (!defined('ABSPATH')) {
                 <td>Pagination style. Options: <code>live</code>, <code>number</code>.</td>
                 <td>live</td>
             </tr>
-            <tr>
-                <td><code>form</code></td>
-                <td>Search form style. Options: <code>inline</code>.</td>
-                <td>inline</td>
-            </tr>
         </tbody>
     </table>
 
+    <p class="abet_doc_section_intro">
+        Without <code>post_id</code>, <code>[abpet-booking]</code> renders the full booking page: the Buy Ticket search
+        form, the taxonomy filter bar, the event cards, and pagination. Example: <code>[abpet-booking column="3"]</code>.
+    </p>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>8.0-frontend-booking-list-shortcode-grid-view.png"><img class="abet_doc_screen_img" src="#" alt="Frontend booking list (grid)"></div>
+
+    <p class="abet_doc_section_intro">
+        With <code>post_id</code>, the same shortcode prints only the booking card for that event. Example:
+        <code>[abpet-booking post_id="123"]</code>. The two screenshots below show a seat-plan event and a ticket-type event.
+    </p>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>8.3-frontend-booking-list-shortcode-single-event-with-seatplan.png"><img class="abet_doc_screen_img" src="#" alt="Event booking card with seat plan"></div>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>8.4-frontend-booking-list-shortcode-single-event-with-ticket-type.png"><img class="abet_doc_screen_img" src="#" alt="Event booking card with ticket types"></div>
+
     <h3>📄 Post List Shortcode</h3>
     <p class="abet_doc_section_intro">
-        The <code>[abpet-post]</code> shortcode displays events without the booking/search interface. It accepts the
-        same <code>post_id</code>, category, location, organizer, brand, speaker, filter, style, column, show, sort, and
-        pagination parameters as the booking shortcode. When <code>post_id</code> is set, only the registration section for that event is shown (other listing/filter options are ignored).
+        The <code>[abpet-post]</code> shortcode displays events without the booking search form. Without
+        <code>post_id</code> it shows the taxonomy filter bar and the event cards, and each card links to the event
+        details page. With <code>post_id</code> it renders the full details page for that one event, using the template
+        saved on the event (Default, Light or Modern): hero image, title, date and schedule, location, description,
+        booking form, timeline, speakers, FAQ, terms, map, slider and related events. Other listing attributes are
+        ignored.
     </p>
 
-    <p class="abet_doc_section_intro"><strong>Example (Grid layout):</strong> <code>[abpet-post style="grid"]</code> or <code>[abpet-booking style="grid"]</code> — shows events in a grid.</p>
+    <p class="abet_doc_section_intro"><strong>Example (Grid layout):</strong> <code>[abpet-post style="grid"]</code> — shows events in a grid.</p>
     <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>9.0-frontend-event-list-shortcode-grid-view.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list (grid)"></div>
 
-    <p class="abet_doc_section_intro"><strong>Example (Masonry layout):</strong> <code>[abpet-post style="missionary"]</code> or <code>[abpet-booking style="missionary"]</code> — shows events in a masonry layout.</p>
+    <p class="abet_doc_section_intro"><strong>Example (Masonry layout):</strong> <code>[abpet-post style="missionary"]</code> — shows events in a masonry layout.</p>
     <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>9.2-frontend-event-list-shortcode-massonry-view.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list (masonry)"></div>
 
-    <p class="abet_doc_section_intro"><strong>Example (List layout):</strong> <code>[abpet-post style="list"]</code> or <code>[abpet-booking style="list"]</code> — shows events in a list view.</p>
+    <p class="abet_doc_section_intro"><strong>Example (List layout):</strong> <code>[abpet-post style="list"]</code> — shows events in a list view.</p>
     <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>9.1-frontend-event-list-shortcode-list-view.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event list (list)"></div>
 
-    <p class="abet_doc_section_intro"><strong>Example (Single event by <code>post_id</code>):</strong> <code>[abpet-post post_id="123"]</code> or <code>[abpet-booking post_id="123"]</code> — shows only that event’s registration/details view (other filters/list options are ignored).</p>
+    <div class="abet_doc_callout abet_doc_callout_note">
+        <strong>ℹ️ The two shortcodes are not interchangeable with post_id</strong>
+        <code>[abpet-post post_id="123"]</code> prints the full details page for event 123, in whatever template that
+        event uses. <code>[abpet-booking post_id="123"]</code> prints only the booking card for event 123: title, date
+        and time, tickets or seat plan, attendee form and add-to-cart. Use <code>abpet-booking</code> when your page
+        already provides the hero and copy, and <code>abpet-post</code> when you want the plugin to render everything.
+    </div>
+
+    <p class="abet_doc_section_intro"><strong>Example (Full details page by <code>post_id</code>):</strong> <code>[abpet-post post_id="123"]</code> — renders the event details template selected on that event. Other filters and list options are ignored.</p>
     <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>10.1-frontend-event-details-page-default-template-witn-ticket-type.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event details (default template)"></div>
 
-    <p class="abet_doc_section_intro"><strong>Another single-event style example:</strong> same as above with a different event details template/style (modern) — output depends on your event/template settings.</p>
+    <p class="abet_doc_section_intro"><strong>Another details template example:</strong> the same <code>[abpet-post post_id]</code> shortcode for an event that uses the Modern template. The layout changes, the content comes from the event.</p>
     <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>10.2-frontend-event-details-page-modern-template-witn-ticket-type.png"><img class="abet_doc_screen_img" src="#" alt="Frontend event details (modern template)"></div>
 
     <h3>🖼️ Gallery Shortcode</h3>

@@ -108,34 +108,58 @@ if (!defined('ABSPATH')) {
     <h3>🪑 Seat Plan Configuration (reserved seating)</h3>
     <p class="abet_doc_section_intro">
         When <strong>Ticket Type</strong> is set to <em>Seat Plan</em>, the ticket rows are replaced by seat plan rows.
-        The <em>Total Seat</em> counter at the top shows the combined seats of all attached plans.
+        The <em>Total Seat</em> counter at the top shows the combined seats of all attached plans. The plans themselves
+        are designed once under <em>Ticket/Seat Plan</em>; this tab only attaches them to the event.
     </p>
     <ol class="abet_doc_steps">
         <li><strong>Add a seat label</strong> — click <em>Add New Seat Label</em> to add a row.</li>
         <li><strong>Select the seat plan</strong> — choose one of the reusable plans from the <em>Seat Plan Name</em>
             list.</li>
         <li><strong>Set the frontend name</strong> — enter the label customers see, for example <em>Lower Deck</em>.
+            This field is required and becomes the <em>Seat Label</em> selector when the event has more than one plan.
         </li>
         <li><strong>Check the quantities</strong> — <em>Type Wise Quantity</em> shows the seat counts per ticket type
-            and <em>Total Quantity</em> shows the plan total. Both come from the plan and are read-only here.</li>
-        <li><strong>Set ticket prices</strong> — the small table beside the rows lists each ticket type with a price
-            field.</li>
-        <li><strong>Save the event</strong> — the seat plan appears on the event details page for customers.</li>
+            and <em>Total Quantity</em> shows the plan total. Both come from the plan and are read-only here. The type
+            breakdown column appears only while <em>Multiple Ticket Type?</em> is ON.</li>
+        <li><strong>Set ticket prices</strong> — the table beside the rows lists each detected ticket type with a price
+            field. Prices are per event, so the same plan can cost different amounts at different events.</li>
+        <li><strong>Save the event</strong> — the seat plan appears in the event's booking form for customers.</li>
     </ol>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.2.0-admin-event-seatplan-configuration-with-multi-ticket-type.png"><img class="abet_doc_screen_img" src="#" alt="Event seat plan configuration with multiple ticket types"></div>
+
+    <p class="abet_doc_section_intro">
+        With <em>Multiple Ticket Type?</em> OFF, the type breakdown is hidden and the price table collapses to a single
+        row that applies to every seat in the attached plans:
+    </p>
+    <div class="abet_doc_screen" data-abet-doc-img="<?php echo esc_url(ABPET_IMG_DIR) ?>2.2.1-admin-event-seatplan-configuration-with-single-ticket-type.png"><img class="abet_doc_screen_img" src="#" alt="Event seat plan configuration with a single ticket type"></div>
 
     <h3>🛠️ Row actions</h3>
     <ul>
         <li><strong>View</strong> — open the seat plan preview.</li>
-        <li><strong>Sort</strong> — drag the row to change the order of plans on the frontend.</li>
+        <li><strong>Sort</strong> — drag the row to change the order of plans. The first row is the default plan in the
+            frontend <em>Seat Label</em> selector.</li>
         <li><strong>Delete</strong> — detach the seat plan from this event. The global plan is not deleted.</li>
     </ul>
 
     <div class="abet_doc_callout abet_doc_callout_note">
+        <strong>ℹ️ One plan or several</strong>
+        Add one row for a single map. Add several rows to sell separate areas, for example a floor and a balcony; the
+        booking form then shows a <em>Seat Label</em> dropdown and the plan name is appended to the seat in the cart.
+    </div>
+
+    <div class="abet_doc_callout abet_doc_callout_note">
         <strong>ℹ️ Reserved seat availability</strong>
-        Seat plans and their seat-to-ticket-type mapping are designed once under
-        <em>Ticket/Seat Plan</em>. Once an order reaches one of the statuses selected in
+        Availability is tracked per event date and session, so the same seat can be free on one date and sold on
+        another. Once an order reaches one of the statuses selected in
         <em>Global Configuration → Events → Booked Status</em>, the booked seats are marked as taken and cannot be
         selected again.
+    </div>
+
+    <div class="abet_doc_callout abet_doc_callout_warn">
+        <strong>⚠️ Editing a plan affects every attached event</strong>
+        The event stores the plan ID. Editing the layout in <em>Ticket/Seat Plan</em> updates all events that use it,
+        and renaming a seat that already has bookings can make it look available again. Clone the plan before making
+        structural changes once sales have started.
     </div>
 
     <div class="abet_doc_callout abet_doc_callout_tip">

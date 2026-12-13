@@ -70,8 +70,8 @@ if (!defined('ABSPATH')) {
 
     <div class="abet_doc_callout abet_doc_callout_tip">
         <strong>💡 Per-event shortcode</strong>
-        The <em>Shortcode</em> column shows <code>[abpet-post post_id="…"]</code> for that event. Copy it into any
-        page to list or link that single event; use <code>[abpet-booking post_id="…"]</code> when you want its
-        booking form on its own page.
+        The <em>Shortcode</em> column shows <code>[abpet-post post_id="…"]</code> for that event. Paste it into any
+        page to render that event's full details page in its saved template; use <code>[abpet-booking post_id="…"]</code>
+        when you only want the booking form on its own page.
     </div>
 </div>

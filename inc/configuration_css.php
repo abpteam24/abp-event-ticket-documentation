@@ -4,10 +4,10 @@ if (!defined('ABSPATH')) {
 } ?>
 <div class="abet_doc_panel" data-tabs="#abet_css_value">
     <div class="abet_doc_page_head">
-        <h2>🎨 CSS Property</h2>
+        <h2>🎨 Typography (CSS Property)</h2>
         <p class="abet_doc_lede">
-            The <strong>CSS Property</strong> section customizes the plugin's frontend styling without editing code.
-            The values are stored as plugin options and applied through CSS variables.
+            The <strong>Typography</strong> tab (previously called CSS Property) customizes the plugin's frontend
+            styling without editing code. The values are stored as plugin options and applied through CSS variables.
         </p>
     </div>
 
@@ -22,19 +22,19 @@ if (!defined('ABSPATH')) {
         <tbody>
             <tr>
                 <td><strong>Colours</strong></td>
-                <td>Base Color, Alternate Color, Default Color, Warning Color, Section Background Color.</td>
+                <td>Base Color, Alternate Color, Default Text Color.</td>
             </tr>
             <tr>
                 <td><strong>Typography</strong></td>
-                <td>Default Font Size, Label Font Size, Font Size H1–H6, Button Font Size.</td>
+                <td>Default Font Size, Label Font Size, Font Size H1–H6, Button Font Size, Small Font Size.</td>
             </tr>
             <tr>
                 <td><strong>Shape</strong></td>
                 <td>Default Border Radius.</td>
             </tr>
             <tr>
-                <td><strong>Buttons</strong></td>
-                <td>Button Text Color and Button Background Color.</td>
+                <td><strong>Spacing</strong></td>
+                <td>Margin/Padding/Gap base value.</td>
             </tr>
         </tbody>
     </table>
